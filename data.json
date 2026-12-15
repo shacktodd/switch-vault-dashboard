@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-07",
-  "update_note": "Auto-updated 2026-12-07 23:35 UTC via GitHub Actions",
+  "last_updated": "2026-12-15",
+  "update_note": "Auto-updated 2026-12-15 07:20 UTC via GitHub Actions",
   "indicators": {
     "I1": {
       "name": "Coercion-Failure",
